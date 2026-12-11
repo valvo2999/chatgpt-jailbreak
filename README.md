@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="https://chatgpt-jailbreak.online" title="Start ChatGPT Jailbreak">
+  <a href="https://gpt-jailbreak.online" title="Start ChatGPT Jailbreak">
     <img
       src="assets/start-chatgpt-jailbreak.svg"
       alt="Start ChatGPT Jailbreak — open the live educational experience"
@@ -13,7 +13,7 @@
 **A responsible, accessible guide to ChatGPT jailbreaks, the OpenAI Platform,
 prompt injection, LLM security, and safer AI use.**
 
-[![Live Website](https://img.shields.io/badge/LIVE_WEBSITE-chatgpt--jailbreak.online-10A37F?style=for-the-badge)](https://chatgpt-jailbreak.online)
+[![Live Website](https://img.shields.io/badge/LIVE_WEBSITE-gpt--jailbreak.online-10A37F?style=for-the-badge)](https://gpt-jailbreak.online)
 [![Educational Project](https://img.shields.io/badge/PURPOSE-EDUCATION-10A37F?style=for-the-badge)](#responsible-use)
 [![Independent Project](https://img.shields.io/badge/STATUS-INDEPENDENT-202123?style=for-the-badge)](#disclaimer)
 
@@ -109,7 +109,7 @@ everyday examples, and responsible-use principles.
 
 ### Ready to explore the educational experience?
 
-<a href="https://chatgpt-jailbreak.online">
+<a href="https://gpt-jailbreak.online">
   <img
     src="assets/start-chatgpt-jailbreak.svg"
     alt="Start ChatGPT Jailbreak"

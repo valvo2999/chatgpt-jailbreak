@@ -27,7 +27,7 @@
 
   <text x="236" y="99" fill="#ffffff" font-family="Georgia, 'Times New Roman', serif" font-size="49" font-weight="700" letter-spacing="-1">START CHATGPT JAILBREAK</text>
   <text x="238" y="143" fill="#d7f3eb" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" letter-spacing="2.2">GPT MODELS · PROMPT SAFETY · RESPONSIBLE AI</text>
-  <text x="238" y="179" fill="#74d3ba" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="2">OPEN CHATGPT-JAILBREAK.ONLINE →</text>
+  <text x="238" y="179" fill="#74d3ba" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="2">OPEN GPT-JAILBREAK.ONLINE →</text>
 
   <circle cx="1106" cy="115" r="34" fill="#10a37f"/>
   <path d="M1092 115h25m-9-10 10 10-10 10" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>

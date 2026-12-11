@@ -1,7 +1,7 @@
 {
   "name": "chatgpt-jailbreak",
   "description": "A responsible educational guide to ChatGPT, GPT models, the OpenAI Platform, AI jailbreaks, prompt injection, LLM security, red teaming, and safer AI use.",
-  "homepage": "https://chatgpt-jailbreak.online",
+  "homepage": "https://gpt-jailbreak.online",
   "visibility": "public",
   "topics": [
     "chatgpt",
